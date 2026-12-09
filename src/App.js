@@ -961,7 +961,7 @@ function ChatInterface({ mode, placeholder, startLabel, internal, clientFieldLab
             {ticketLoading ? "Drafting…" : "⊕ Draft Jira ticket"}
           </button>
           <span style={{ color: COLORS.slate, fontSize: 11, fontFamily: "'DM Sans', sans-serif" }}>
-            When you're done chatting, if your interaction here with the agent requires a Jira ticket, the agent drafts it and the app sends it to Jira — a product manager reviews and approves it in Jira.
+            When you're done chatting, if your interaction here with the agent requires a Jira ticket, the agent drafts it and the app sends it to Jira, where a product manager reviews and approves it in Jira.
           </span>
         </div>
       )}
