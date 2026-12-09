@@ -1436,19 +1436,19 @@ function AboutModal({ onClose }) {
         </div>
         <div style={{ padding: 22 }}>
           <Section label="What this is">
-            This is a working demo I built. Meridian is a fictional SaaS company (a company that provides software as a service). This demo uses an AI assistant for client enablement: helping customers get up and running on Meridian's software, and helping the Meridian team support them. Customers get guided onboarding (help getting set up) and work out what they need to learn. The Meridian team gets help supporting customers, tracking client activity, and turning a conversation into a follow-up task (a Jira ticket, Jira being a tool many teams use to track work). Meridian is fictional, but the work patterns are real and transferable. For the purposes of this demo, nothing you type is saved after your visit.
+            A working demo of an AI assistant for client enablement at Meridian, a fictional SaaS company. Clients get guided onboarding and a personalized learning path. The Meridian team gets help prepping accounts, tracking client activity, and turning conversations into Jira tickets. The company is fictional; the work patterns are real.
           </Section>
           <Section label="Why I built it">
-            I believe the fastest way to learn what's worth building is to build something real and put it in front of people. Business analysts call this 'build to elicit'. Rather than only describing how I approach problems, I wanted to show it. I did enough analysis to know who the users are and what's worth building, then designed and built this app. Every reaction to the app is a form of elicitation that sharpens the thinking.
+            The fastest way to learn what's worth building is to build something real and put it in front of people. Business Analysts call it "build to elicit." I did enough analysis to know who the users are, then built this so every reaction sharpens the thinking.
           </Section>
           <Section label="A note on governance">
-            Any action with a real consequence, like drafting a Jira ticket, is proposed by the agent and approved by a human. The human-in-the-loop step is deliberate governance while the agent earns trust, with a path to more autonomy over time.
+            Any action with a real consequence, like drafting a Jira ticket, is proposed by the agent and approved by a human. That's deliberate while the agent earns trust, with a path to more autonomy over time.
           </Section>
           <Section label="What's next: connecting to Jira">
-            Today the Jira ticket is a draft that stays inside this demo. I'm exploring connecting it to Jira for real using MCP (Model Context Protocol, an open standard that lets an AI assistant use other tools directly). Atlassian, the company behind Jira, offers its own MCP server, so the assistant could create the ticket in Jira itself. The human-in-the-loop step stays the same: a person reviews the draft before it's sent, and a product manager approves it in Jira.
+            Today the ticket draft stays inside the demo. I'm exploring MCP (Model Context Protocol, an open standard that lets an AI assistant use other tools directly) so the assistant can create tickets in Jira through Atlassian's MCP server. A person still reviews every draft, and a product manager approves it in Jira.
           </Section>
           <Section label="Who built it">
-            I'm a client enablement and business analysis professional. I built this app as I conduct a job search for my next role. If you'd like to know more about how I work and approach problems, or you're hiring in healthcare, education, or New York City government in business analysis, client enablement, or product operations, I'd love to connect!
+            I'm a client enablement and business analysis professional looking for my next role in business analysis, client enablement, or product operations, especially in healthcare, education, or New York City government. If you'd like to see how I work, I'd love to connect!
           </Section>
           <a href="https://www.linkedin.com/in/tom-porto/" target="_blank" rel="noopener noreferrer" style={{ display: "inline-block", background: COLORS.amber, color: COLORS.navy, textDecoration: "none", borderRadius: 9, padding: "11px 20px", fontFamily: "'DM Mono', monospace", fontSize: 13, fontWeight: 700, letterSpacing: "0.03em", marginTop: 4 }}>
             Connect with me on LinkedIn &rarr;
