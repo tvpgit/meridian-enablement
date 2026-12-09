@@ -1251,7 +1251,7 @@ function ActivityFeed({ activities, teamMember, setTeamMember, onMarkHandled }) 
         padding: "10px 14px", marginBottom: 18, color: COLORS.slate, fontSize: 12,
         fontFamily: "'DM Sans', sans-serif", lineHeight: 1.5,
       }}>
-                In production, this feed is populated automatically — client sessions log to the account record via HubSpot and the backend, so the whole account team stays aware without anyone sharing manually.
+                In production, sessions log to the client's HubSpot record automatically, so no one has to share them by hand.
       </div>
 
       <div
@@ -1268,7 +1268,7 @@ function ActivityFeed({ activities, teamMember, setTeamMember, onMarkHandled }) 
           style={{ flex: 1, minWidth: 120, background: COLORS.navyMid, border: "none", borderRadius: 6, padding: "6px 10px", color: COLORS.white, fontFamily: "'DM Sans', sans-serif", fontSize: 13, outline: "none" }}
         />
         <span style={{ color: COLORS.slate, fontSize: 11, fontFamily: "'DM Sans', sans-serif", flexBasis: "100%", lineHeight: 1.4 }}>
-          {nameError ? "Enter your name so actions can be attributed." : "In production this is your authenticated HubSpot identity, so every action is automatically attributed."}
+          {nameError ? "Enter your name so actions can be attributed." : "In production, this is your HubSpot login, so every action is attributed to you."}
         </span>
       </div>
 
@@ -1310,10 +1310,10 @@ function ActivityFeed({ activities, teamMember, setTeamMember, onMarkHandled }) 
         }}>
           <div style={{ fontSize: 30 }}>📥</div>
           <div style={{ color: COLORS.white, fontSize: 15, fontWeight: 600, fontFamily: "'DM Sans', sans-serif" }}>
-            No client activity yet
+            Nothing here yet
           </div>
           <div style={{ color: COLORS.slate, fontSize: 13, fontFamily: "'DM Sans', sans-serif", maxWidth: 320, lineHeight: 1.5 }}>
-            When a client shares a session from the client view, a summary appears here for their account team.
+            Share a session from the Client view and it'll show up here.
           </div>
         </div>
       ) : (
