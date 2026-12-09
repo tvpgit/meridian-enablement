@@ -1726,7 +1726,7 @@ const TOUR_STEPS = {
       placement: "bottom",
       requiresTab: "client-training",
       title: "Find your training needs",
-      body: "Answer a few questions here and get a prioritized learning path based on what you actually need to know.",
+      body: "Answer a few questions and find out what to learn first, with a learning path built for you.",
     },
   ],
   team: [
@@ -1801,7 +1801,7 @@ const TOUR_STEPS = {
       placement: "bottom",
       requiresTab: "practice",
       title: "Practice",
-      body: "Role-play the onboarding flow (as the client or the CSM) to master the process.",
+      body: "Role-play onboarding as the client or the CSM.",
     },
     {
       id: "shared",
