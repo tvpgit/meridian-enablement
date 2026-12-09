@@ -1109,7 +1109,7 @@ const TAB_CONFIG = {
       companyField: "Company name",
       template: ONBOARDING_TEMPLATE,
       startLabel: "Onboarding Assistant",
-      desc: "Guide new clients through setup, surface blockers early, and accelerate time-to-value.",
+      desc: "Get new clients set up faster and catch blockers early.",
     },
     {
       id: "client-training",
@@ -1120,7 +1120,7 @@ const TAB_CONFIG = {
       moduleLabel: "Training Needs",
       companyField: "Company name",
       startLabel: "Training Needs",
-      desc: "Determine what you need to learn to get the most from the platform, with a prioritized learning path.",
+      desc: "Find out what to learn first, with a learning path built for you.",
     },
   ],
   team: [
@@ -1132,7 +1132,7 @@ const TAB_CONFIG = {
       canDraftTicket: true,
       clientField: "Client name / account",
       startLabel: "Onboarding Co-pilot",
-      desc: "Prep and track a client's onboarding — next steps, likely blockers, and follow-ups.",
+      desc: "Prep and track a client's onboarding: next steps, likely blockers, and follow-ups.",
     },
     {
       id: "training-copilot",
@@ -1148,7 +1148,7 @@ const TAB_CONFIG = {
       id: "activity",
       label: "Client Activity",
       type: "feed",
-      desc: "See summaries of recent client self-service sessions, shared by clients with their account team.",
+      desc: "Summaries of sessions clients have shared with their account team.",
     },
     {
       id: "practice",
@@ -1157,7 +1157,7 @@ const TAB_CONFIG = {
       internal: true,
       clientField: "Scenario / client",
       startLabel: "Onboarding Practice",
-      desc: "Role-play the onboarding flow — as the client or the CSM — to master the process.",
+      desc: "Role-play onboarding as the client or the CSM.",
     },
     {
       id: "shared",
