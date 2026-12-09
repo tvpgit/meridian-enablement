@@ -276,6 +276,7 @@ export default async function handler(req, res) {
         body: JSON.stringify({
           model: "claude-sonnet-5-5",
           max_tokens: maxTokens, // server-decided, caller can never override
+          thinking: { type: "between_tools" }, // no up-front thinking, keeps replies fast and within the token cap
           system,
           messages,
         }),
@@ -292,7 +293,7 @@ export default async function handler(req, res) {
     }
 
     const data = await response.json();
-    const text = data.content?.[0]?.text || "";
+    const text = (data.content || []).filter((b) => b.type === "text").map((b) => b.text).join("");
     return res.status(200).json({ text });
   } catch (err) {
     if (err.name === "AbortError") {
