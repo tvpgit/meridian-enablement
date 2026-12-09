@@ -509,16 +509,6 @@ function ChatInterface({ mode, placeholder, startLabel, internal, clientFieldLab
     && (!companyField || !!company.trim())
     && (!isInternal || !!client.trim());
 
-  const missingFields = [];
-  if (!name.trim()) missingFields.push("name");
-  if (!role.trim()) missingFields.push("role");
-  if (companyField && !company.trim()) missingFields.push(companyField.toLowerCase());
-  if (isInternal && !client.trim()) missingFields.push((clientFieldLabel || "client account").toLowerCase());
-  const missingText =
-    missingFields.length === 0 ? "" :
-    missingFields.length === 1 ? missingFields[0] :
-    missingFields.slice(0, -1).join(", ") + " and " + missingFields[missingFields.length - 1];
-
   async function startConversation() {
     if (!formValid) return;
     setStarted(true);
@@ -781,9 +771,12 @@ function ChatInterface({ mode, placeholder, startLabel, internal, clientFieldLab
         </div>
 
         <div style={{ ...noteStyle, marginTop: -6 }}>
+          Demo only, nothing you enter is saved.{" "}
           {isInternal
-            ? "In production, your name, role, and client account are populated automatically from HubSpot."
-            : "In production, your name, role, and company name are populated automatically from HubSpot."}
+            ? (clientFieldLabel === "Scenario / client"
+                ? "In production, your name and role fill in from HubSpot."
+                : "In production, your name, role, and client account fill in from HubSpot.")
+            : "In production, your name, role, and company fill in from HubSpot."}
         </div>
 
         <button
@@ -808,14 +801,6 @@ function ChatInterface({ mode, placeholder, startLabel, internal, clientFieldLab
           BEGIN SESSION →
         </button>
 
-        {!formValid && (
-          <div style={{ ...noteStyle, marginTop: 12 }}>
-            Enter your {missingText} to begin.
-          </div>
-        )}
-        <div style={{ ...noteStyle, marginTop: 6 }}>
-          This is a demo. Your name and messages are in no way stored or saved.
-        </div>
       </div>
     );
   }
