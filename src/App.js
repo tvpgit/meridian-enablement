@@ -998,7 +998,7 @@ function ChatInterface({ mode, placeholder, startLabel, internal, clientFieldLab
           <span style={{ color: COLORS.slate, fontSize: 11, fontFamily: "'DM Sans', sans-serif" }}>
             {shared
               ? "Your Meridian Team will see a summary of this session in their Client Activity feed. Subsequent chats you make in this session will not be shared. Click the 'Reset conversation' icon below to start a new chat session."
-              : "When you're done chatting, check the box to share your session with your Meridian Team. Once you check the box, subsequent chats you make in this session will not be shared. Click the 'Reset conversation' icon below to start a new chat session."}
+              : "When you're done chatting, check the box to share a summary of your chat with your Meridian Team, or leave it unchecked to keep it private. Once you check the box, later chats in this session won't be shared. Click the 'Reset conversation' icon below to start a new chat session."}
           </span>
         </div>
       )}
