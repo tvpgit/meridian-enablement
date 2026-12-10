@@ -1448,7 +1448,7 @@ function AboutModal({ onClose }) {
             Today the ticket draft stays inside the demo. I'm exploring MCP (Model Context Protocol, an open standard that lets an AI assistant use other tools directly) so the assistant can create tickets in Jira through Atlassian's MCP server. A person still reviews every draft, and a product manager approves it in Jira.
           </Section>
           <Section label="Who built it">
-            I'm a client enablement and business analysis professional looking for my next role in business analysis, client enablement, or product operations, especially in healthcare, education, or New York City government. If you'd like to see how I work, I'd love to connect!
+            I'm a client enablement and business analysis professional looking for my next role in product operations, business analysis, and AI-driven workflow automation. If you'd like to see how I work, I'd love to connect!
           </Section>
           <a href="https://www.linkedin.com/in/tom-porto/" target="_blank" rel="noopener noreferrer" style={{ display: "inline-block", background: COLORS.amber, color: COLORS.navy, textDecoration: "none", borderRadius: 9, padding: "11px 20px", fontFamily: "'DM Mono', monospace", fontSize: 13, fontWeight: 700, letterSpacing: "0.03em", marginTop: 4 }}>
             Connect with me on LinkedIn &rarr;
